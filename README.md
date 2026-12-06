@@ -21,7 +21,7 @@ Co-founder of **Peak.bureau** — a communications agency.
 
 Studied cinema and television cinematography at KNU.
 Transitioned into communications — PR, account management, media production.
-Currently finishing an MA in Strategic Communications and pursuing a PhD in social communications.
+Currently finishing an MA in Strategic Communications and plan to pursue a Ph.D. in social communications.
 
 ## Stack (vibe side)
 
